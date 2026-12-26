@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage Intacct Planning (Sage Budgeting and Planning)](https://sage.com)**  
-
-  Cloud budgeting, forecasting, and what-if scenario planning software integrated natively with Sage Intacct General Ledger for collaborative departmental budgets and rolling forecasts.
-
-
-
-- **[Workday Adaptive Planning](https://workday.com)**  
-
-  Enterprise cloud FP&A platform uniting continuous financial budgeting, workforce headcount planning, sales capacity modeling, and multi-dimensional scenario forecasting.
-
-
-
-- **[Anaplan](https://anaplan.com)**  
-
-  Cloud-native Connected Planning platform powered by the in-memory Hyperblock engine linking corporate finance, supply chain, workforce, and revenue plans in real time.
-
-
-
-- **[Planful](https://planful.com)**  
-
-  Cloud Financial Performance Management (FPM) suite automating structured budgeting, financial consolidation, cash-flow forecasting, and executive management reporting.
-
-
-
-- **[Vena Solutions](https://venasolutions.com)**  
-
-  Complete FP&A platform combining a native Microsoft Excel interface with a centralized OLAP database, workflow approvals, and audit trails for budgeting and close management.
-
-
-
-- **[Pigment](https://pigment.com)**  
-
-  Modern business planning and FP&A platform offering intuitive multi-dimensional modeling, real-time ERP/HRIS connectors, scenario branching, and collaborative board reporting.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A solution allowing finance teams to keep existing Excel financial models while automating ERP/CRM data consolidation, version control, and variance dashboards.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A software built for SMBs and accounting firms uniting driver-based financial modeling, workforce planning, three-statement forecasting, and KPI dashboards.
-
-
-
-- **[Cube Cloud](https://cube.dev)**  
-
-  Universal semantic layer and FP&A data hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and budgets bi-directionally.
-
-
-
-- **[Mosaic (Strategic Finance / HiBob FP&A)](https://mosaic.tech)**  
-
-  Strategic finance platform connecting ERP, CRM, HRIS, and billing data in real time to automate SaaS metrics, headcount planning, and dynamic cash-flow forecasting.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Workday Adaptive Planning](https://workday.com)** | Enterprise cloud FP&A platform uniting continuous financial budgeting, workforce headcount planning, sales capacity modeling, and multi-dimensional scenario forecasting. | ~$25,000+/year (entry/pilot deployments; mid-market $80,000–$300,000+/year) | 30-day free trial (sandbox/test-drive with core planning features, reporting walkthrough, and foundational modeling; no production rollout) | ~$38B–$45B market cap (~$9.55B–$10.4B annual revenue) |
+| **[Sage Intacct Planning](https://sage.com)** | Cloud budgeting, forecasting, and what-if scenario planning software integrated natively with Sage Intacct General Ledger for collaborative departmental budgets and rolling forecasts. | ~$15,000–$35,000+/year (core Sage Intacct starts ~$11,000–$12,000/year + Planning add-on) | No free tier or self-serve free trial (custom guided demo only) | Multi-billion LSE-listed parent (The Sage Group plc, LSE: SGE) |
+| **[Anaplan](https://anaplan.com)** | Cloud-native Connected Planning platform powered by the in-memory Hyperblock engine linking corporate finance, supply chain, workforce, and revenue plans in real time. | ~$30,000–$50,000/year (entry single-use-case; enterprise $150,000–$1,000,000+/year) | No public free tier or free trial (90-day learning environment strictly for Level 1/2 certification students) | $10.4B–$10.7B acquisition valuation (Thoma Bravo; ~$592.2M FY22 revenue) |
+| **[Mosaic (Strategic Finance / HiBob FP&A)](https://mosaic.tech)** | Strategic finance platform connecting ERP, CRM, HRIS, and billing data in real time to automate SaaS metrics, headcount planning, and dynamic cash-flow forecasting. | ~$6–$12+ PEPM (HiBob core HR base; Bob Finance/FP&A bundled via custom quote) | No free tier or free trial (requires custom sales demo and quote) | ~$3.2B valuation (~$400M est. annual revenue; parent HiBob) |
+| **[Pigment](https://pigment.com)** | Modern business planning and FP&A platform offering intuitive multi-dimensional modeling, real-time ERP/HRIS connectors, scenario branching, and collaborative board reporting. | ~$30,000–$50,000/year (entry/pilot; mid-market $75,000–$200,000+/year) | No free tier or self-serve free trial (scheduled demo and tailored PoC/pilot only) | $2.3B valuation ($100M+ ARR) |
+| **[Vena Solutions](https://venasolutions.com)** | Complete FP&A platform combining a native Microsoft Excel interface with a centralized OLAP database, workflow approvals, and audit trails for budgeting and close management. | ~$450/user/month (~$75,000–$250,000+ total first-year cost incl. implementation) | No free tier or free trial (scheduled demo and PoC discussions only) | ~$1B valuation (~$100M est. ARR) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A solution allowing finance teams to keep existing Excel financial models while automating ERP/CRM data consolidation, version control, and variance dashboards. | ~$24,000/year (entry/2-user setup; scales to $50,000–$150,000+/year) | No free tier or self-serve free trial (custom demo and quote only) | ~$174M total VC funding raised (private; valuation/ARR undisclosed) |
+| **[Planful](https://planful.com)** | Cloud Financial Performance Management (FPM) suite automating structured budgeting, financial consolidation, cash-flow forecasting, and executive management reporting. | ~$15,000–$20,000/year (entry; median mid-market ~$42,000/year) | No free tier or self-serve free trial (scheduled demo and paid agreement required) | ~$90M–$145M est. ARR (private, PE-backed; valuation undisclosed) |
+| **[Cube Cloud](https://cube.dev)** | Universal semantic layer and FP&A data hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and budgets bi-directionally. | $40/developer/month + ~$0.10/CCU ($99/month minimum on Starter) | Free-forever Cloud Free Tier (capped monthly AI tokens, restricted daily requests & workbooks) + open-source Cube Core | ~$10M–$15M est. annual revenue ($49M+ VC funding; private) |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A software built for SMBs and accounting firms uniting driver-based financial modeling, workforce planning, three-statement forecasting, and KPI dashboards. | ~$10,000–$20,000/year (direct business Starter); $50/month (accounting/vCFO wholesale) | No free tier or self-serve free trial (demo and sales-assisted PoC only) | ~$10M+ est. ARR ($33.6M total VC funding; private) |
 
 
 
